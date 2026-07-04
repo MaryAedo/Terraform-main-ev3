@@ -1,5 +1,5 @@
 # ==============================================================================
-# Evaluación Parcial 2 - Infraestructura como Código II (AUY1105)
+# Evaluación Parcial 3 - Infraestructura como Código II (AUY1105)
 # Orquestador Raíz de Infraestructura Modularizada
 # ==============================================================================
 
@@ -15,6 +15,6 @@ module "computo" {
   source = "git::https://github.com/Solange-sm/terraform-aws-EC2-AUY1105-Grupo-4.git?ref=v2.0.0"
   
   subnet_id         = module.redes.public_subnet_ids[0]
-  security_group_id = module.redes.security_group_id
+  security_group_id = sg-0ed2105fe62f65c9b
   environment       = "AUY1105-appiac"
 }

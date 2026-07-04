@@ -1,1 +1,0 @@
-{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"computo","Source":"git::https://github.com/Solange-sm/terraform-aws-EC2-AUY1105-Grupo-4.git?ref=v2.0.0","Dir":".terraform/modules/computo"},{"Key":"redes","Source":"git::https://github.com/Solange-sm/terraform-aws-vpc-AUY1105-Grupo-4.git//vpc_module?ref=V2.0.0","Dir":".terraform/modules/redes/vpc_module"}]}
